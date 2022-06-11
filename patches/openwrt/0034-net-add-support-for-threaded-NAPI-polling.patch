@@ -24,6 +24,7 @@ Cc: Hillf Danton <hdanton@sina.com>
 Signed-off-by: Felix Fietkau <nbd@nbd.name>
 ---
 
+diff --git a/include/linux/netdevice.h b/include/linux/netdevice.h
 --- a/include/linux/netdevice.h
 +++ b/include/linux/netdevice.h
 @@ -327,6 +327,7 @@ struct napi_struct {
@@ -77,6 +78,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
   *	netif_tx_napi_add - initialize a NAPI context
   *	@dev:  network device
   *	@napi: NAPI context
+diff --git a/net/core/dev.c b/net/core/dev.c
 --- a/net/core/dev.c
 +++ b/net/core/dev.c
 @@ -160,6 +160,7 @@ static DEFINE_SPINLOCK(offload_lock);
@@ -275,6 +277,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
  	dev_boot_phase = 0;
  
  	/* The loopback device is special if any other network devices
+diff --git a/net/core/net-sysfs.c b/net/core/net-sysfs.c
 --- a/net/core/net-sysfs.c
 +++ b/net/core/net-sysfs.c
 @@ -441,6 +441,52 @@ static ssize_t proto_down_store(struct d
