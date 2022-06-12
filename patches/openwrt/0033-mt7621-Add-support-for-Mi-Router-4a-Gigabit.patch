@@ -8,7 +8,7 @@ diff --git a/package/gluon-core/luasrc/lib/gluon/upgrade/010-primary-mac b/packa
 index d0f43aeb0810bd0841c90dc1bc0c18d7aa591fa7..12c5b0a039e58d0b3bc07852816e90a6eaa8fd9e 100644
 --- a/package/gluon-core/luasrc/lib/gluon/upgrade/010-primary-mac
 +++ b/package/gluon-core/luasrc/lib/gluon/upgrade/010-primary-mac
-@@ -156,6 +156,9 @@ local primary_addrs = {
+@@ -156,6 +156,9 @@
  		{'ramips', 'mt7620', {
  			'miwifi-mini',
  		}},
