@@ -5,7 +5,7 @@ Subject: mt7621: Add support for Xiaomi Mi Router 4A Gigabit
 Signed-off-by: Enrico Meinel <mail@enricomeinel.de>
 
 diff --git a/package/gluon-core/luasrc/lib/gluon/upgrade/010-primary-mac b/package/gluon-core/luasrc/lib/gluon/upgrade/010-primary-mac
-index dae573db..e4fcbf67 100755
+index 02e413..e93dca7 100755
 --- a/package/gluon-core/luasrc/lib/gluon/upgrade/010-primary-mac
 +++ b/package/gluon-core/luasrc/lib/gluon/upgrade/010-primary-mac
 @@ -156,6 +156,9 @@ local primary_addrs = {
